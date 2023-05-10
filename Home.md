@@ -1,0 +1,3 @@
+Microflora Danica (MfD) is set to create the compendium of the microbial populations of Denmark using 10'000+ samples encompassing soils, waters and sediments from natural, agricultural and built environments.
+
+More than 40 subprojects are included in MfD, with various degrees of spatial resolutions, depth of associated data and technical challenges. This wiki is meant to help the researchers in navigating the various subprojects, data and results from MfD.
