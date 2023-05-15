@@ -65,3 +65,13 @@ The EUNIS tables provided by the European Environment Agency contain also links 
 The image on the right depicts the EUNIS (on the left side) and the Natura 2000 (on the left) classification systems as trees. The trees were rooted for plotting purposes and in the Natura 2000 the 2nd digit of the 4XXX series (0) was treated as a proper second level. The EUNIS classification was truncated the third level (which has a comparable size to the one of Natura 2000), because the matches with other ontologies were reported only at this level. The grey links are the matches between entries of the two systems. The majority of the relationships (61.3% and 65.1% to EUNIS and Natura 2000, respectively), are one-on-one. There are two extreme cases in which EUNIS gather 12 habitats of the Natura 2000 system: T17 and T19. Both those cases are forests and have a wealth of subcategories in the EUNIS classification.
 
 An important advantage of the the EUNIS classification is that it contains a man-made habitat category (highlighted in blue in the image on the right) conversely to the Natura 2000.
+
+## Example: Natura 2000's 1210 vs. EUNIS N11
+
+The Natura2000 class 1210 Annual vegetation of drift lines corresponds to four matches in the EUNIS ontology. These matches include:
+- N11 Atlantic, Baltic, and Arctic sand beach;
+- N12 Mediterranean and Black Sea sand beach;
+- N21 Atlantic, Baltic, and Arctic coastal shingle beach. and
+- N22 Mediterranean and Black Sea coastal shingle beach.
+
+The EUNIS ontology incorporates more geographical context, resulting in the possibility to prune the matches (i.e. Denmark is among the regions listed in N11 and N21). To further prune the habitat choice, sampling pictures can be utilized, distinguishing between shingle and sand.
