@@ -1,4 +1,4 @@
-<img src="https://github.com/cmc-aau/mfd_wiki/blob/main/images/mfd_logo.png" width="11%" height="11%" align="left">
+<img src="https://github.com/cmc-aau/mfd_wiki/blob/main/images/mfd_logo.png" width="12%" height="12%" align="left">
 
 The project is founded by the [Poul Due Jensens Fond](https://www.pdjf.dk/).
 
