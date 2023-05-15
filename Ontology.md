@@ -66,7 +66,7 @@ The image on the right depicts the EUNIS (on the left side) and the Natura 2000 
 
 An important advantage of the the EUNIS classification is that it contains a man-made habitat category (highlighted in blue in the image on the right) conversely to the Natura 2000.
 
-## Example: Natura 2000's 1210 vs. EUNIS N11
+## Example: Natura 2000's 1210 vs. EUNIS' N11
 
 The Natura 2000 class 1210 Annual vegetation of drift lines corresponds to four matches in the EUNIS ontology. These matches include:
 - N11 Atlantic, Baltic, and Arctic sand beach;
