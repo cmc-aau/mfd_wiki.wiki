@@ -27,7 +27,7 @@ Checking the manual (extract below on the right) it is possible to retrieve the 
 
 <img src="https://github.com/cmc-aau/mfd_wiki/blob/main/images/eunis_tree.png" width="50%" height="50%" align="right">
 
-The EUNIS information system plays a vital role in supporting the implementation of the Biodiversity Strategy for 2030 by contributing to the knowledge base.
+The [EUNIS information system](https://www.eea.europa.eu/data-and-maps/data/eunis-habitat-classification-1) plays a vital role in supporting the implementation of the Biodiversity Strategy for 2030 by contributing to the knowledge base.
 
 It employs a unique naming convention, with a variable number of characters, to classify biodiversity-related information. Each term begins with one of seven letters that designate the general "category" and is followed by up to seven characters, indicating the depth of knowledge within the ontology.
 
@@ -57,3 +57,11 @@ The custom MfD ontology is an extension of the Natura 2000 classification where 
 <br/><br/>
 
 # Match across ontologies
+
+<img src="https://github.com/cmc-aau/mfd_wiki/blob/main/images/comparison_tree_highlight.png" width="30%" height="30%" align="right">
+
+The EUNIS tables provided by the European Environment Agency contain also links to other classification systems, e.g., Natura 2000.
+
+The image on the right depicts the EUNIS (on the left side) and the Natura 2000 (on the left) classification systems as trees. The trees were rooted for plotting purposes and in the Natura 2000 the 2nd digit of the 4XXX series (0) was treated as a proper second level. The EUNIS classification was truncated the third level (which has a comparable size to the one of Natura 2000), because the matches with other ontologies were reported only at this level. The grey links are the matches between entries of the two systems. The majority of the relationships (61.3% and 65.1% to EUNIS and Natura 2000, respectively), are one-on-one. There are two extreme cases in which EUNIS gather 12 habitats of the Natura 2000 system: T17 and T19. Both those cases are forests and have a wealth of subcategories in the EUNIS classification.
+
+An important advantage of the the EUNIS classification is that it contains a man-made habitat category (highlighted in blue in the image on the right) conversely to the Natura 2000.
