@@ -68,7 +68,7 @@ An important advantage of the the EUNIS classification is that it contains a man
 
 ## Example: Natura 2000's 1210 vs. EUNIS N11
 
-The Natura2000 class 1210 Annual vegetation of drift lines corresponds to four matches in the EUNIS ontology. These matches include:
+The Natura 2000 class 1210 Annual vegetation of drift lines corresponds to four matches in the EUNIS ontology. These matches include:
 - N11 Atlantic, Baltic, and Arctic sand beach;
 - N12 Mediterranean and Black Sea sand beach;
 - N21 Atlantic, Baltic, and Arctic coastal shingle beach. and
