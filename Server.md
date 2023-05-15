@@ -4,9 +4,9 @@ The data hub for the MfD project is the CMC server at the University of Aalborg,
 
 The location of the MfD folder on the server is `/projects/microflora_danica/` and the `data/sequencing/` folder follows the following structure:
 
-| Folder | Content |
+| Folder &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Content |
 | --- | --- |
-| ├── raw/ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Raw sequences (named as `<JOURNAL TYPE>-<JOURNAL NUMBER>-<WELL POSITION>_<SEQUENCING LANE>_<READ DIRECTION>.fastq.gz`) |
+| ├── raw/ | Raw sequences (named as `<JOURNAL TYPE>-<JOURNAL NUMBER>-<WELL POSITION>_<SEQUENCING LANE>_<READ DIRECTION>.fastq.gz`) |
 | │ &nbsp; └── \<sequence_type\>/ | Each folder will be fel-descriptive in the the type of sequencing data included (illumia, ONT, etc) | 
 | ├── trimmed/ | Trimmed sequences (named as `<JOURNAL TYPE>-<JOURNAL NUMBER>-<WELL POSITION>_<SEQUENCING LANE>_<READ DIRECTION>.fastq.gz`) |
 | │ &nbsp; └── \<sequence_type\>/ | Each folder will be fel-descriptive in the the type of sequencing data included (illumia, ONT, etc) |
