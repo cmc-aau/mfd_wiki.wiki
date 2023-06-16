@@ -8,10 +8,10 @@ The location of the MfD folder on the server is `/projects/microflora_danica/` a
 | --- | --- |
 | ├── raw/ | Raw sequences |
 | │ &nbsp; └── \<sequence_type\>/ | Each folder will be self-descriptive about the the type of sequencing data included (shallow_metagenomes, ht_paper, etc) | 
-| │ &nbsp; │ &nbsp; └── files | Sequencing files named as `<JOURNAL TYPE>-<JOURNAL NUMBER>-<WELL POSITION>_<SEQUENCING LANE>_<READ DIRECTION>.fastq.gz` | 
+| &nbsp; │ &nbsp; └── files | Sequencing files named as `<JOURNAL TYPE>-<JOURNAL NUMBER>-<WELL POSITION>_<SEQUENCING LANE>_<READ DIRECTION>.fastq.gz` | 
 | ├── trimmed/ | Trimmed sequences |
 | │ &nbsp; └── \<sequence_type\>/ | Each folder will be self-descriptive about the the type of sequencing data included (shallow_metagenomes, ht_paper, etc) |
-| │ &nbsp; │ &nbsp; └── files | Sequencing files named as `<JOURNAL TYPE>-<JOURNAL NUMBER>-<WELL POSITION>_<SEQUENCING LANE>_<READ DIRECTION>.fastq.gz` | 
+| &nbsp; │ &nbsp; └── files | Sequencing files named as `<JOURNAL TYPE>-<JOURNAL NUMBER>-<WELL POSITION>_<SEQUENCING LANE>_<READ DIRECTION>.fastq.gz` | 
 | └── gene_tables/ | Tables of quantified genes |
 
 Where 
