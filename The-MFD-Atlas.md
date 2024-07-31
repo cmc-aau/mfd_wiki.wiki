@@ -4,16 +4,18 @@ Microflora Danica is the Atlas of the enviromental microbiomes of Denmark. It re
 
 In 1752, King [Frederik V of Denmark](https://en.wikipedia.org/wiki/Frederick_V_of_Denmark), in line with the historical context of the Age of Enlightenment, commissioned the [Flora Danica](https://en.wikipedia.org/wiki/Flora_Danica) project to [Georg C. Oeder](https://en.wikipedia.org/wiki/Georg_Christian_Oeder), initiating an “Opus Incomparibile” that took 122 years and produced one of the world’s most unique works in natural history. The resulting atlas included 3000 botanic engravings of flowers and plants over 17 volumes. In 2019, we initiated the Microflora Danica (MFD) project with the aim of cataloguing the microbiomes of Denmark.
 
-# Section I: The Microflora Danica data set
+# The results of Microflora Danica
 
-# Section II: The Danish microbiome is diverse and mirrors the global microbiome
+## Section I: The Microflora Danica data set
 
-# Section III: Alpha and gamma diversity as habitat management discriminators
+## Section II: The Danish microbiome is diverse and mirrors the global microbiome
 
-# Section IV: Convergence of supervised and unsupervised habitat descriptors
+## Section III: Alpha and gamma diversity as habitat management discriminators
+
+## Section IV: Convergence of supervised and unsupervised habitat descriptors
 
 The Microflora Danica dataset presents a unique opportunity to investigate how microbial communities corroborate habitat ontologies defined by macroflora and abiotic observations. Generally, we found a good separation between the different MFDO1 habitats in ordination space (with the exception of MFDO1 “Bogs, mires and fens”). To take advantage of the high-resolution MFD ontology, we used the prokaryotic 16S rRNA gene fragment counts as predictor variables in a random forest habitat classification across all MFD ontology levels and taxonomic ranks (phylum to genus). The analysis can be reproduced using the following github [repo](https://github.com/cmc-aau/mfd_hab_class). Some habitats were difficult to model, e.g. all agricultural fields, where the level of shared taxa was large, while habitats with highest model scores were more specialised microbiomes (e.g. “Saltwater” and “Wastewater”).
 
-# Section V: Core genera are abundant and prevalent across habitats in Denmark
+## Section V: Core genera are abundant and prevalent across habitats in Denmark
 
-# Section VI: MAGs from Danish habitats double the known species fraction in metagenomes
+## Section VI: MAGs from Danish habitats double the known species fraction in metagenomes
