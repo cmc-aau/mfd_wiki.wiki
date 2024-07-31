@@ -19,3 +19,5 @@ The Microflora Danica dataset presents a unique opportunity to investigate how m
 ## Section V: Core genera are abundant and prevalent across habitats in Denmark
 
 ## Section VI: MAGs from Danish habitats double the known species fraction in metagenomes
+
+## Section VII: Distribution patterns of canonical and novel nitrifiers across Danish habitats
