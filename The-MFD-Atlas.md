@@ -8,6 +8,8 @@ In 1752, King [Frederik V of Denmark](https://en.wikipedia.org/wiki/Frederick_V_
 
 ## Section I: The Microflora Danica data set
 
+The MFD dataset includes 10,686 shotgun metagenomes and 449 full-length 16S and 18S rRNA collections, linked to a detailed [5-level habitat ontology](https://github.com/cmc-aau/mfd_wiki/wiki/Ontology). The full-length collections were augmented with publicly available datasets to generate the Microflora Global (MFG) database of 350,815 species representatives. Metagenomics samples have an average sequencing depth of 4.5 Gbp, totaling to 48.2 Tbp for the entire project. The main numbers, sampling map and sankey plot of the habitats' breakdown can be reproduced using the following github [repo](https://github.com/cmc-aau/mfd_overview).
+
 ## Section II: The Danish microbiome is diverse and mirrors the global microbiome
 
 ## Section III: Alpha and gamma diversity as habitat management discriminators
