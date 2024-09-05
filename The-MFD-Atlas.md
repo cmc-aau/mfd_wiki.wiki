@@ -12,6 +12,8 @@ The MFD dataset includes 10,686 shotgun metagenomes and 449 full-length 16S and 
 
 ## Section II: The Danish microbiome is diverse and mirrors the global microbiome
 
+The Microflora Danica full-length 16S rRNA dataset contained 21.3 million sequences representing 168,938 species-level (98.7%) OTUs. These sequences were used to estimate the total number of species across the Danish habitats covered. The sequences were also compared to public databases, demonstrating that we had uncovered significant phylogenetic novelty at lower taxonomic levels (species and genus), while the higher ranks were already well covered. We also evaluated the coverage of the Microflora Global (MFG) database and its ability to classify 16S rRNA amplicons and metagenomic reads. This showed significant improvements compared to state-of-the-art databases such as GreenGenes2, GTDB, and SILVA, not only for data from the MFD project but also for data from the Global Prokaryote Consensus (GPC) project. Finally, we also investigated the diversity of microeukaryotes in the MFD habitats based on 13.4 million full-length 18S rRNA sequences representing 12,440 species-level (99.0%) OTUs. The analyses can be reproduced using the following github [repo](https://github.com/cmc-aau/mfd_danish_vs_global_microbiome_section).
+
 ## Section III: Alpha and gamma diversity as habitat management discriminators
 
 ## Section IV: Convergence of supervised and unsupervised habitat descriptors
