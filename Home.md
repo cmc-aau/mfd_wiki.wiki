@@ -2,4 +2,4 @@ Microflora Danica (MFD) is set to create the compendium of the microbial populat
 
 More than 40 subprojects are included in MFD, with various degrees of spatial resolutions, depth of associated data and technical challenges. This wiki is meant to help the researchers in navigating the various subprojects, data and results from MFD.
 
-The first flagship manuscript "Microflora Danica: the atlas of Danish environmental microbiomes" is available as a [preprint](https://www.biorxiv.org/content/10.1101/2024.06.27.600767v1) on bioRxiv. The [data]() are publicly available, its findings can be explored and reproduced starting from [The MFD Atlas](https://github.com/cmc-aau/mfd_wiki/wiki/The-MFD-Atlas) page of this wiki.
+The first flagship manuscript "Microflora Danica: the atlas of Danish environmental microbiomes" is available as a [preprint](https://www.biorxiv.org/content/10.1101/2024.06.27.600767v1) on bioRxiv. The [data](https://github.com/cmc-aau/mfd_wiki/wiki/Data) are publicly available, its findings can be explored and reproduced starting from [The MFD Atlas](https://github.com/cmc-aau/mfd_wiki/wiki/The-MFD-Atlas) page of this wiki.
