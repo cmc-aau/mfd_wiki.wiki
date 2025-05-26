@@ -1,4 +1,4 @@
-The classification of habitats has played an important role in understanding ecological systems at scale and informing policymakers and regulations. There are multiple ways of classifying habitats and we decided to explore some of them to include a comprehensive view of the sampling sites of MfD.
+The classification of habitats has played an important role in understanding ecological systems at scale and informing policymakers and regulations. There are multiple ways of classifying habitats and we decided to explore some of them to include a comprehensive view of the sampling sites of MFD.
 
 # Natura 2000
 
@@ -48,9 +48,9 @@ In the same file it is possible to obtain info about the diagnostic, constant an
 
 <br/><br/>
 
-# Custom MfD ontology
+# Custom MFD ontology
 
-The custom MfD ontology is an extension of the Natura 2000 classification where we mostly acted in two ways:
+The custom MFD ontology is an extension of the Natura 2000 classification where we mostly acted in two ways:
 - Slightly modifying the existing classification (i.e., creating a second level to the 4XXX division);
 - Adding completely absent categories (i.e., the man-made environments)
 
