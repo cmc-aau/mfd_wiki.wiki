@@ -4,4 +4,4 @@ All the sequencing data produced in the MFD project are available on NCBI under 
 
 # Internal collaborations
 
-The data from the MfD are also stored in the local servers at the University of Aalborg for the moment. For internal collaborations see the [Server](https://github.com/cmc-aau/mfd_wiki/wiki/Server) page.
+The data from the MFD are also stored in the local servers at the University of Aalborg for the moment. For internal collaborations see the [Server](https://github.com/cmc-aau/mfd_wiki/wiki/Server) page.
